@@ -1,0 +1,13 @@
+date,product,region,units_sold,price
+2024-01-01,Laptop,East,2,999.99
+2024-01-01,Mouse,West,5,29.99
+2024-01-02,Keyboard,North,3,79.99
+2024-01-02,Monitor,South,1,299.99
+2024-01-03,Laptop,East,1,999.99
+2024-01-03,Mouse,West,10,29.99
+2024-01-04,Keyboard,North,2,79.99
+2024-01-04,Monitor,South,2,299.99
+2024-01-05,Laptop,West,3,999.99
+2024-01-05,Desk,East,4,199.99
+2024-01-06,Mouse,North,8,29.99
+2024-01-06,Headset,South,6,59.99
